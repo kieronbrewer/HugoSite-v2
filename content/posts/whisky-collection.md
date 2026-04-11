@@ -2,7 +2,7 @@
 title: "My current whisky collection"
 date: 2021-09-30T08:10:55-05:00
 draft: false
-featuredImagePreview: "/images/Whisky-Collection.webp"
+featuredImagePreview: "/images/whisky-collection.webp"
 author: "Kieron"
 authorlink: "https://www.linkedin.com/in/kieronbrewer/"
 categories: ["whiskey"]
