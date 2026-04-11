@@ -8,7 +8,7 @@ authorlink: "https://www.linkedin.com/in/kieronbrewer/"
 categories: ["whiskey"]
 tags: ["scotch", "whisky", "irish whisky", "single malt", "irish whiskey", "blended scotch", "bourbon", "rye"]
 ---
-{{< figure src="/images/Whisky-Collection.webp" width="100%" alt="My current whisky collection" >}}
+{{< figure src="/images/whisky-collection.webp" width="100%" alt="My current whisky collection" >}}
 Current whisky collection as of: 14/Aug/2022
 
 ## Scotland
