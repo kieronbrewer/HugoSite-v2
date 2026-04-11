@@ -1,4 +1,3 @@
-# Use DecapBridge PKCE auth (required)
 backend:
   name: git-gateway
   repo: kieronbrewer/HugoSite-v2
@@ -8,8 +7,6 @@ backend:
   auth_endpoint: /sites/77577ff6-c649-45b9-8189-f43534568c5f/pkce
   auth_token_endpoint: /sites/77577ff6-c649-45b9-8189-f43534568c5f/token
   gateway_url: https://gateway.decapbridge.com
-
-  # See who did what (optional)
   commit_messages:
     create: Create {{collection}} “{{slug}}” - {{author-name}} <{{author-login}}> via DecapBridge
     update: Update {{collection}} “{{slug}}” - {{author-name}} <{{author-login}}> via DecapBridge
@@ -18,24 +15,17 @@ backend:
     deleteMedia: Delete “{{path}}” - {{author-name}} <{{author-login}}> via DecapBridge
     openAuthoring: Message {{message}} - {{author-name}} <{{author-login}}> via DecapBridge
 
-# Enable PKCE fields (optional, recommended)
 auth:
   email_claim: email
   first_name_claim: first_name
   last_name_claim: last_name
   avatar_url_claim: avatar_url
 
-# Better Decap + Bridge logo (optional)
 logo_url: https://decapbridge.com/decapcms-with-bridge.svg
-
-# Add site links in Decap CMS (optional)
-site_url: http://kieron.blog
-
-# This tells Decap where to save uploaded images
+site_url: https://kieron.blog
 media_folder: "static/images"
 public_folder: "/images"
 
-# This defines the "Content Types" you can edit
 collections:
   - name: "posts"
     label: "Blog Posts"
