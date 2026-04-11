@@ -1,4 +1,4 @@
-baseURL = 'https://kieron.blog'
+baseURL = 'https://kieron.blog/'
 languageCode = 'en-us'
 title = 'kieron.blog'
 theme = 'PaperMod'
