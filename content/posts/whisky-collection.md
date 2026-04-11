@@ -1,60 +1,77 @@
 ---
-title: "My current whisky collection"
-date: 2021-09-30T08:10:55-05:00
 draft: false
-featuredImagePreview: "/images/whisky-collection.webp"
-author: "Kieron"
-authorlink: "https://www.linkedin.com/in/kieronbrewer/"
-categories: ["whiskey"]
-tags: ["scotch", "whisky", "irish whisky", "single malt", "irish whiskey", "blended scotch", "bourbon", "rye"]
+authorlink: https://www.linkedin.com/in/kieronbrewer/
+author: Kieron
+title: My current whisky collection
+date: 2021-09-30T08:10:55-05:00
+tags:
+  - scotch
+  - whisky
+  - irish whisky
+  - single malt
+  - irish whiskey
+  - blended scotch
+  - bourbon
+  - rye
+featuredImagePreview: /images/whisky-collection.webp
+categories:
+  - whiskey
 ---
 {{< figure src="/images/whisky-collection.webp" width="100%" alt="My current whisky collection" >}}
 Current whisky collection as of: 14/Aug/2022
 
 ## Scotland
+
 ### Single Malt
-+ Arran 10
-+ Caol Ila 12
-+ Glenfiddich 15
-+ Glenmorangie	15
-+ Highland Park	18
-+ Knockando extra old (no age statement)
-+ Knockdhu 6
-+ Lagavulin 16
-+ Laphroaig 10
-+ Macduff 7
-+ Royal Lochnagar Select Reserve (no age statement)
-+ Talisker 14
-+ Toremore 12
+
+* Arran 10
+* Caol Ila 12
+* Glenfiddich 15
+* Glenmorangie	15
+* Highland Park	18
+* Knockando extra old (no age statement)
+* Knockdhu 6
+* Lagavulin 16
+* Laphroaig 10
+* Macduff 7
+* Royal Lochnagar Select Reserve (no age statement)
+* Talisker 14
+* Toremore 12
 
 ### Blends
-+ Johnnie Walker Black Label
-+ Johnnie Walker Blue Label
-+ Johnnie Walker Double Black
-+ Johnnie Walker Gold Label
-+ Johnnie Walker Green Label (pre 2016 reboot)
-+ Johnnie Walker High Rye
-+ Shackleton
+
+* Johnnie Walker Black Label
+* Johnnie Walker Blue Label
+* Johnnie Walker Double Black
+* Johnnie Walker Gold Label
+* Johnnie Walker Green Label (pre 2016 reboot)
+* Johnnie Walker High Rye
+* Shackleton
 
 ## United States of America
+
 ### Bourbon
-+ Baker's 7
-+ George Dickel Sour Mash 8
-+ George Dickel Tobasco barrel finish
-+ Old Granddad bonded
-+ Rock Filtered Stones Throw
-+ Rock Filtered Black Hammer
-+ Smooth Ambler Contradiction
-+ Very Old Barton
+
+* Baker's 7
+* George Dickel Sour Mash 8
+* George Dickel Tobasco barrel finish
+* Old Granddad bonded
+* Rock Filtered Stones Throw
+* Rock Filtered Black Hammer
+* Smooth Ambler Contradiction
+* Very Old Barton
 
 ### Rye
-+ High West Double Rye
-+ George Dickel Rye
-+ Triple R Russian River Rye
+
+* High West Double Rye
+* George Dickel Rye
+* Triple R Russian River Rye
 
 ## Canada
-+ Canadian Club
+
+* Canadian Club
 
 ## Ireland
-+ Hellcat Maggie
-+ Prize fight
+
+* Hellcat Maggie
+* Prize fight.
