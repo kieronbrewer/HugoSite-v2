@@ -74,4 +74,4 @@ Current whisky collection as of: 14/Aug/2022
 ## Ireland
 
 * Hellcat Maggie
-* Prize fight.
+* Prize fight
