@@ -5,9 +5,10 @@ authorlink: https://www.linkedin.com/in/kieronbrewer/
 hidden: true
 author: Kieron
 slug: Edward
+hiddenInHomeList: true
 title: Voicemails From Edward
 date: 2024-06-19T09:38:18-05:00
-hiddenInHomeList: true
+unlisted: true
 featuredImagePreview: /images/youve got voicemail.webp
 hiddenFromSearch: true
 ---
