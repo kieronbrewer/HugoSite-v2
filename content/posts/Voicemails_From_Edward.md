@@ -9,7 +9,6 @@ slug: Edward
 date: 2024-06-19T09:38:18-05:00
 featuredImagePreview: /images/youve got voicemail.webp
 hiddenFromSearch: true
-hidden: true
 ---
 
 {{< figure src="/images/youve got voicemail.webp" width="100%" alt="An image of a podcast microphone - thanks to Jonathan Velasquez via Unsplash" >}}
