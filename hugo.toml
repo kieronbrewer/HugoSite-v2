@@ -5,7 +5,7 @@ theme = 'PaperMod'
 
 [params]
     description = "Marketing Ops professional, home lab enthusiast, and automation nerd living in Minnetonka, MN."
-    keywords = ["Marketing Operations", "Home Lab", "Hugo", "Automation", "HubSpot"]
+    keywords = ["Marketing Operations", "Home Lab", "Hugo", "Automation", "HubSpot", "AI"]
     author = "Kieron Brewer"
 
 [params.assets]
