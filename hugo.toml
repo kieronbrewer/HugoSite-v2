@@ -1,4 +1,34 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://kieron.blog'
 languageCode = 'en-us'
-title = 'My New Hugo Site'
+title = 'kieron.blog'
 theme = 'PaperMod'
+
+[params]
+    description = "Marketing Ops professional, home lab enthusiast, and automation nerd living in Minnetonka, MN."
+    keywords = ["Marketing Operations", "Home Lab", "Hugo", "Automation", "HubSpot"]
+    author = "Kieron Brewer"
+
+[params.assets]
+    favicon = "/favicon.ico"
+    # favicon16x16 = "/favicon-16x16.png"
+    # favicon32x32 = "/favicon-32x32.png"
+    # apple_touch_icon = "/apple-touch-icon.png"
+    # safari_pinned_tab = "/safari-pinned-tab.svg"
+
+[[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/kieronbrewer"
+
+[[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/yourprofile"
+
+[[menu.main]]
+    name = "Archive"
+    url = "/archives"
+    weight = 10
+
+[[menu.main]]
+    name = "Tags"
+    url = "/tags"
+    weight = 30

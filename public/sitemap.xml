@@ -2,17 +2,84 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-04-11T10:03:00-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-04-11T10:03:00-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/2026-04-11-this-is-a-test-in-decap/</loc>
+    <lastmod>2026-04-11T10:03:00-05:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/posts/my-first-post/</loc>
     <lastmod>2026-04-04T20:03:55-05:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-04-04T20:03:55-05:00</lastmod>
+    <loc>http://localhost:1313/posts/test/</loc>
+    <lastmod>2025-01-04T19:30:14-06:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-04-04T20:03:55-05:00</lastmod>
+    <loc>http://localhost:1313/posts/edward/</loc>
+    <lastmod>2024-06-19T09:38:18-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
+    <lastmod>2022-11-19T17:14:22-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/how-i-use-twitter/</loc>
+    <lastmod>2022-11-19T17:14:22-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/social/</loc>
+    <lastmod>2022-11-19T17:14:22-06:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2022-11-19T17:14:22-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/twitter/</loc>
+    <lastmod>2022-11-19T17:14:22-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/media/</loc>
+    <lastmod>2022-08-09T12:11:30-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/podcasts/</loc>
+    <lastmod>2022-08-09T12:11:30-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/recomended-podcasts/</loc>
+    <lastmod>2022-08-09T12:11:30-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/my-nft-learning-journey/</loc>
+    <lastmod>2021-11-27T15:00:07-06:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/blended-scotch/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/bourbon/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/irish-whiskey/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/irish-whisky/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/whisky-collection/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/rye/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/scotch/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/single-malt/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/whiskey/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/whisky/</loc>
+    <lastmod>2021-09-30T08:10:55-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/about/</loc>
+    <lastmod>2021-08-03T14:17:12-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archives/</loc>
   </url>
 </urlset>

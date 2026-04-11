@@ -1,19 +1,196 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>My New Hugo Site</title>
+    <title>kieron.blog</title>
     <link>http://localhost:1313/</link>
-    <description>Recent content on My New Hugo Site</description>
+    <description>Recent content on kieron.blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 04 Apr 2026 20:03:55 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 11 Apr 2026 10:03:00 -0500</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>This is a test in DeCap</title>
+      <link>http://localhost:1313/posts/2026-04-11-this-is-a-test-in-decap/</link>
+      <pubDate>Sat, 11 Apr 2026 10:03:00 -0500</pubDate>
+      <guid>http://localhost:1313/posts/2026-04-11-this-is-a-test-in-decap/</guid>
+      <description>&lt;p&gt;This is a totally published post&lt;/p&gt;</description>
+    </item>
     <item>
       <title>My First Post</title>
       <link>http://localhost:1313/posts/my-first-post/</link>
       <pubDate>Sat, 04 Apr 2026 20:03:55 -0500</pubDate>
       <guid>http://localhost:1313/posts/my-first-post/</guid>
       <description></description>
+    </item>
+    <item>
+      <title>Test</title>
+      <link>http://localhost:1313/posts/test/</link>
+      <pubDate>Sat, 04 Jan 2025 19:30:14 -0600</pubDate>
+      <guid>http://localhost:1313/posts/test/</guid>
+      <description>&lt;h2 id=&#34;this-is-a-test&#34;&gt;this is a test&lt;/h2&gt;</description>
+    </item>
+    <item>
+      <title>Voicemails From Edward</title>
+      <link>http://localhost:1313/posts/edward/</link>
+      <pubDate>Wed, 19 Jun 2024 09:38:18 -0500</pubDate>
+      <guid>http://localhost:1313/posts/edward/</guid>
+      <description>&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/youve%20got%20voicemail.webp&#34;
+         alt=&#34;An image of a podcast microphone - thanks to Jonathan Velasquez via Unsplash&#34; width=&#34;100%&#34;/&gt; 
+&lt;/figure&gt;
+
+&lt;h1 id=&#34;some-voicemails-i-got-from-my-neighbour&#34;&gt;Some voicemails I got from my neighbour&lt;/h1&gt;
+&lt;h2 id=&#34;10apr2024&#34;&gt;10/Apr/2024&lt;/h2&gt;
+&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
+      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/oeFiApfDg_A?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+
+&lt;h2 id=&#34;30may2024&#34;&gt;30/May/2024&lt;/h2&gt;
+&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
+      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/0oARF1HIHkg?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;
+
+&lt;h2 id=&#34;7jun2024&#34;&gt;7/Jun/2024&lt;/h2&gt;
+&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
+      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/9AcGs848DwA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;
+    &lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>How_I_use_Twitter</title>
+      <link>http://localhost:1313/posts/how-i-use-twitter/</link>
+      <pubDate>Sat, 19 Nov 2022 17:14:22 -0600</pubDate>
+      <guid>http://localhost:1313/posts/how-i-use-twitter/</guid>
+      <description>&lt;p&gt;Twitter is getting a lot of attention recently, for various reasons. A few years ago I was finding it unusable. I don&amp;rsquo;t spend a ton of time on Twitter, and I don&amp;rsquo;t post much. What I do is follow a small list of journalists who post good content and who curate good information from other sources.&lt;/p&gt;
+&lt;p&gt;These people were mixed in with hundreds of other accounts I&amp;rsquo;ve followed over the years, all of whom are tweeting and retweeting on all kinds of topics.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Podcasts Recommendations</title>
+      <link>http://localhost:1313/posts/recomended-podcasts/</link>
+      <pubDate>Tue, 09 Aug 2022 12:11:30 -0500</pubDate>
+      <guid>http://localhost:1313/posts/recomended-podcasts/</guid>
+      <description>&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpg&#34;
+         alt=&#34;An image of a podcast microphone - thanks to Jonathan Velasquez via Unsplash&#34; width=&#34;100%&#34;/&gt; 
+&lt;/figure&gt;
+
+&lt;p&gt;Pocasts are easily my primary medium for information consumption. If I&amp;rsquo;m talking to you about something I recently learned, it&amp;rsquo;s probably from one of these pods.
+These are the podcasts that are in my regular rotation.&lt;/p&gt;
+&lt;h2 id=&#34;an-unorganized-list-of-podcasts-i-listen-to&#34;&gt;An unorganized list of podcasts I listen to:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.thebulwark.com/podcast/the-bulwark-podcast/&#34;&gt;The Bulwark Podcast&lt;/a&gt;
+A daily center right politics podcast with guests from across the political spectrum, discussing the day&amp;rsquo;s news.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://andrewsullivan.substack.com/podcast&#34;&gt;The DishCast with Andrew Sullivan&lt;/a&gt;
+A great interviewer, hit and miss for me depending on guest&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.refinelabs.com/podcast&#34;&gt;State of Demand Gen&lt;/a&gt;
+B2B Marketing podcast, looking beyond standard attribution models&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://podcasts.voxmedia.com/show/pivot&#34;&gt;Pivot&lt;/a&gt;
+Business and current events conversation&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://tim.blog/podcast/&#34;&gt;The Tim Ferriss Show&lt;/a&gt;
+Lifestyle topics. I always learn something new&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://www.wtfpod.com/&#34;&gt;WTF With Marc Maron&lt;/a&gt;
+A comedian hosting mostly serious interviews&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://findingmastery.net/&#34;&gt;Finding Mastery&lt;/a&gt;
+Sports psychologist interviewing high performers in a variety of fields&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hacksontap.com/&#34;&gt;Hacks On Tap&lt;/a&gt;
+A Democratic and a Republican political strategist discussing current events with a variety of guests&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.offmenupodcast.co.uk/&#34;&gt;Off Menu with Ed Gamble and James Acaster&lt;/a&gt;
+Two comedians interviewing various celebs about their ideal meals&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.buzzsprout.com/1121972&#34;&gt;Deep Questions with Cal Newport&lt;/a&gt;
+Ideas about technology and how to lessen the negative impact&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://dataframed.sounder.fm/&#34;&gt;DataFramed&lt;/a&gt;
+Interesting data science topics&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://fs.blog/knowledge-project-podcast/&#34;&gt;The Knowledge Project&lt;/a&gt;
+All over the place. Always an interesting guest, although I have often never heard of them before&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.spreaker.com/show/impact-theory-with-tom-bilyeu&#34;&gt;Impact Theory with Tom Bilyeu&lt;/a&gt;
+Guest / Topic dependent. Lifestyle design mostly&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.vulture.com/tags/good-one-podcast/&#34;&gt;Good One, a podcast about jokes&lt;/a&gt;
+A funny chap interviews comedians about their favourite jokes and the roots to their comedy&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.richroll.com/all-episodes/&#34;&gt;The Rich Roll Podcast&lt;/a&gt;
+Vegan endurance athlete interviews a variety of high performers about what makes them tick&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.thebulwark.com/podcast/the-next-level-podcast/&#34;&gt;The Next Level&lt;/a&gt;
+Three of the principal Bullwark contributors discuss the news of the week&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>My NFT Learning Journey</title>
+      <link>http://localhost:1313/posts/my-nft-learning-journey/</link>
+      <pubDate>Sat, 27 Nov 2021 15:00:07 -0600</pubDate>
+      <guid>http://localhost:1313/posts/my-nft-learning-journey/</guid>
+      <description>&lt;h2 id=&#34;how-it-started&#34;&gt;How it started&lt;/h2&gt;
+&lt;p&gt;I recently started a new job. In the first few weeks I find myself having a conversation with a new coworker and the topic of crypto currencies and blockchain comes up. Then and probably now too, I understood the very basics. He expressed an opinion that blockchain and Web 3.0 in general is the future of the internet. I hadn&amp;rsquo;t thought of it like that before. Blockchain made sense to me on principle but &amp;ldquo;the future of the internet&amp;rdquo;? I wasn&amp;rsquo;t sure, but he knew what he was talking about on every other topic we&amp;rsquo;d discussed so maybe he was on to something.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My current whisky collection</title>
+      <link>http://localhost:1313/posts/whisky-collection/</link>
+      <pubDate>Thu, 30 Sep 2021 08:10:55 -0500</pubDate>
+      <guid>http://localhost:1313/posts/whisky-collection/</guid>
+      <description>&lt;p&gt;&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;http://localhost:1313/images/Whisky-Collection.webp&#34;
+         alt=&#34;My current whisky collection&#34; width=&#34;100%&#34;/&gt; 
+&lt;/figure&gt;
+
+Current whisky collection as of: 14/Aug/2022&lt;/p&gt;
+&lt;h2 id=&#34;scotland&#34;&gt;Scotland&lt;/h2&gt;
+&lt;h3 id=&#34;single-malt&#34;&gt;Single Malt&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Arran 10&lt;/li&gt;
+&lt;li&gt;Caol Ila 12&lt;/li&gt;
+&lt;li&gt;Glenfiddich 15&lt;/li&gt;
+&lt;li&gt;Glenmorangie	15&lt;/li&gt;
+&lt;li&gt;Highland Park	18&lt;/li&gt;
+&lt;li&gt;Knockando extra old (no age statement)&lt;/li&gt;
+&lt;li&gt;Knockdhu 6&lt;/li&gt;
+&lt;li&gt;Lagavulin 16&lt;/li&gt;
+&lt;li&gt;Laphroaig 10&lt;/li&gt;
+&lt;li&gt;Macduff 7&lt;/li&gt;
+&lt;li&gt;Royal Lochnagar Select Reserve (no age statement)&lt;/li&gt;
+&lt;li&gt;Talisker 14&lt;/li&gt;
+&lt;li&gt;Toremore 12&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;blends&#34;&gt;Blends&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Johnnie Walker Black Label&lt;/li&gt;
+&lt;li&gt;Johnnie Walker Blue Label&lt;/li&gt;
+&lt;li&gt;Johnnie Walker Double Black&lt;/li&gt;
+&lt;li&gt;Johnnie Walker Gold Label&lt;/li&gt;
+&lt;li&gt;Johnnie Walker Green Label (pre 2016 reboot)&lt;/li&gt;
+&lt;li&gt;Johnnie Walker High Rye&lt;/li&gt;
+&lt;li&gt;Shackleton&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;united-states-of-america&#34;&gt;United States of America&lt;/h2&gt;
+&lt;h3 id=&#34;bourbon&#34;&gt;Bourbon&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Baker&amp;rsquo;s 7&lt;/li&gt;
+&lt;li&gt;George Dickel Sour Mash 8&lt;/li&gt;
+&lt;li&gt;George Dickel Tobasco barrel finish&lt;/li&gt;
+&lt;li&gt;Old Granddad bonded&lt;/li&gt;
+&lt;li&gt;Rock Filtered Stones Throw&lt;/li&gt;
+&lt;li&gt;Rock Filtered Black Hammer&lt;/li&gt;
+&lt;li&gt;Smooth Ambler Contradiction&lt;/li&gt;
+&lt;li&gt;Very Old Barton&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;rye&#34;&gt;Rye&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;High West Double Rye&lt;/li&gt;
+&lt;li&gt;George Dickel Rye&lt;/li&gt;
+&lt;li&gt;Triple R Russian River Rye&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;canada&#34;&gt;Canada&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Canadian Club&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;ireland&#34;&gt;Ireland&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Hellcat Maggie&lt;/li&gt;
+&lt;li&gt;Prize fight&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>About this site, and Kieron</title>
+      <link>http://localhost:1313/posts/about/</link>
+      <pubDate>Tue, 03 Aug 2021 14:17:12 -0500</pubDate>
+      <guid>http://localhost:1313/posts/about/</guid>
+      <description>Meet Kieron, the guy behind this site, and learn a bit about how it was built</description>
     </item>
   </channel>
 </rss>
