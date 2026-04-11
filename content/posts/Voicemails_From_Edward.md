@@ -2,11 +2,12 @@
 draft: false
 hiddenFromHomePage: true
 authorlink: https://www.linkedin.com/in/kieronbrewer/
-title: Voicemails From Edward
 hidden: true
 author: Kieron
 slug: Edward
+title: Voicemails From Edward
 date: 2024-06-19T09:38:18-05:00
+hiddenInHomeList: true
 featuredImagePreview: /images/youve got voicemail.webp
 hiddenFromSearch: true
 ---
