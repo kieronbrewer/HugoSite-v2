@@ -42,8 +42,9 @@ collections:
     folder: "content/posts" # Where Hugo looks for your markdown files
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    fields:
+fields:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Publish Date", name: "date", widget: "datetime"}
       - {label: "Draft", name: "draft", widget: "boolean", default: true}
+      - {label: "Hide from Homepage", name: "hidden", widget: "boolean", default: false, required: false} # <--- Add this line
       - {label: "Body", name: "body", widget: "markdown"}
