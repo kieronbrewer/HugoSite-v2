@@ -36,5 +36,5 @@ collections:
       - {label: "Title", name: "title", widget: "string"}
       - {label: "Publish Date", name: "date", widget: "datetime"}
       - {label: "Draft", name: "draft", widget: "boolean", default: true}
-      - {label: "Hide from Homepage", name: "hiddenInHomeList", widget: "boolean", default: false, required: false}
+      - {label: "Unlisted (Hide from all lists & archives)", name: "unlisted", widget: "boolean", default: false, required: false}
       - {label: "Body", name: "body", widget: "markdown"}
