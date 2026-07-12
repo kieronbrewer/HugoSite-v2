@@ -1,0 +1,28 @@
+{{ define "main" }}
+<header class="page-header" style="margin-bottom: 30px;">
+  <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 8px;">{{ .Title }}</h1>
+  {{ with .Description }}
+    <p style="color: var(--text-secondary); margin-top: 10px;">{{ . }}</p>
+  {{ end }}
+</header>
+
+<div class="posts-list">
+  {{ range .Pages }}
+    {{ if not .Params.unlisted }}
+      <article class="post-card">
+        <div class="post-card-meta">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+          <span>&middot;</span>
+          <span>{{ .ReadingTime }} min read</span>
+        </div>
+        <h3 class="post-card-title">
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+        </h3>
+        {{ if .Summary }}
+          <p class="post-card-summary">{{ .Summary | plainify | htmlUnescape | truncate 160 }}</p>
+        {{ end }}
+      </article>
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

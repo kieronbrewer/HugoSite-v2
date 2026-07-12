@@ -27,8 +27,8 @@ Current whisky collection as of: 14/Aug/2022
 * Arran 10
 * Caol Ila 12
 * Glenfiddich 15
-* Glenmorangie	15
-* Highland Park	18
+* Glenmorangie 15
+* Highland Park 18
 * Knockando extra old (no age statement)
 * Knockdhu 6
 * Lagavulin 16
@@ -36,7 +36,7 @@ Current whisky collection as of: 14/Aug/2022
 * Macduff 7
 * Royal Lochnagar Select Reserve (no age statement)
 * Talisker 14
-* Toremore 12
+* Tormore 12
 
 ### Blends
 
@@ -54,10 +54,10 @@ Current whisky collection as of: 14/Aug/2022
 
 * Baker's 7
 * George Dickel Sour Mash 8
-* George Dickel Tobasco barrel finish
+* George Dickel Tabasco barrel finish
 * Old Granddad bonded
-* Rock Filtered Stones Throw
-* Rock Filtered Black Hammer
+* Rock Filter Stones Throw
+* Rock Filter Black Hammer
 * Smooth Ambler Contradiction
 * Very Old Barton
 

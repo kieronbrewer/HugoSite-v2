@@ -1,0 +1,20 @@
+{{ define "main" }}
+<header class="page-header">
+  <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 20px;">{{ .Title }}</h1>
+</header>
+
+{{ $pages := where .Site.RegularPages "Section" "posts" }}
+{{ range $pages.GroupByDate "2006" }}
+  <div class="archive-year" style="font-size: 1.5rem; font-weight: 800; margin-top: 40px; margin-bottom: 20px; color: var(--accent-pink);">{{ .Key }}</div>
+  <div class="archive-list" style="display: flex; flex-direction: column; gap: 8px;">
+    {{ range .Pages }}
+      {{ if not .Params.unlisted }}
+        <div class="archive-item" style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border-color);">
+          <a class="archive-item-title" href="{{ .Permalink }}" style="font-weight: 500;">{{ .Title }}</a>
+          <span class="archive-item-date" style="color: var(--text-muted); font-size: 0.9rem;">{{ .Date.Format "Jan 2" }}</span>
+        </div>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}
+{{ end }}

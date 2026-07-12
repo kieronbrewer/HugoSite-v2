@@ -1,7 +1,10 @@
 baseURL = 'https://kieron.blog/'
 languageCode = 'en-us'
 title = 'kieron.blog'
-theme = 'PaperMod'
+theme = 'minnetonka'
+
+[outputs]
+    home = ["HTML", "RSS", "JSON"]
 
 [params]
     description = "Marketing Ops professional, home lab enthusiast, and automation nerd living in Minnetonka, MN."
@@ -21,12 +24,21 @@ theme = 'PaperMod'
 
 [[params.socialIcons]]
     name = "linkedin"
-    url = "https://linkedin.com/in/yourprofile"
+    url = "https://www.linkedin.com/in/kieronbrewer/"
+
+[[params.socialIcons]]
+    name = "bluesky"
+    url = "https://bsky.app/profile/kieron.blog"
 
 [[menu.main]]
     name = "Archive"
     url = "/archives"
     weight = 10
+
+[[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 20
 
 [[menu.main]]
     name = "Tags"

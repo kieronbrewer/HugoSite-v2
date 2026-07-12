@@ -10,7 +10,7 @@ featuredImagePreview: "/images/Kieron Brewer.webp"
 
 Hi, thanks for paying some attention to my corner of the internet.
 
-So I'm Kieron, a Scotsman based near Minneapolis Minnesota since 2005. I'm a digital marketer by trade with a wide range of experience in the past two decades.
+So I'm Kieron, a Scotsman based near Minneapolis, Minnesota, since 2005. I'm a digital marketer by trade with a wide range of experience in the past two decades.
 {{< figure src="/images/Kieron Brewer.webp" title="Kieron Brewer" width="100%" >}}
 
 Particular areas of focus have been: paid search, digital analytics, tag management, marketing automation, email campaigns, digital body language, and site building.
@@ -21,9 +21,9 @@ This site is built in Hugo. I've been interested in how websites are built since
 
 More recently I've been building sites in Drupal & Backdrop, and of course in Wordpress when I have to.
 
-The core web vitals panic of 2021 sent me down a rabit hole around increasing site speed, and that lead me to Hugo. Hugo is a static site generator, one of a few options for this kind of site, but from what I can tell it's the fastest one around. It's been fun learning about it, and this current site is most of the results.
+The core web vitals panic of 2021 sent me down a rabbit hole around increasing site speed, and that led me to Hugo. Hugo is a static site generator, one of a few options for this kind of site, but from what I can tell it's the fastest one around. It's been fun learning about it, and this current site is most of the results.
 
-Additionally, having a site allows me to experiment with different analytics & tagging solutions. Currently I'm just using free Google Analytics and Google Tag Manager, and could probably go forever without exhausing the possibilities of both. In the future I'd like to experiment with some different open source analytics options.
+Additionally, having a site allows me to experiment with different analytics & tagging solutions. Currently I'm just using free Google Analytics and Google Tag Manager, and could probably go forever without exhausting the possibilities of both. In the future I'd like to experiment with some different open source analytics options.
 
 When I'm not nerding out on technology, you can usually find me reading while enjoying some of the amazing craft beer options available in Minnesota, or with a whisky in hand. Otherwise you might see me on the bike paths on the Twin Cities west side, or purifying myself in the waters of Lake Minnetonka.
 

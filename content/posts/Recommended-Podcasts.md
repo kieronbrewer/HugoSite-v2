@@ -11,7 +11,7 @@ tags: ["podcasts"]
 
 {{< figure src="/images/jonathan-velasquez-c1ZN57GfDB0-unsplash.jpg" width="100%" alt="An image of a podcast microphone - thanks to Jonathan Velasquez via Unsplash" >}}
 
-Pocasts are easily my primary medium for information consumption. If I'm talking to you about something I recently learned, it's probably from one of these pods.
+Podcasts are easily my primary medium for information consumption. If I'm talking to you about something I recently learned, it's probably from one of these pods.
 These are the podcasts that are in my regular rotation.
 
 ## An unorganized list of podcasts I listen to:
@@ -46,4 +46,4 @@ A funny chap interviews comedians about their favourite jokes and the roots to t
 * [The Rich Roll Podcast](https://www.richroll.com/all-episodes/)
 Vegan endurance athlete interviews a variety of high performers about what makes them tick
 * [The Next Level](https://www.thebulwark.com/podcast/the-next-level-podcast/)
-Three of the principal Bullwark contributors discuss the news of the week
+Three of the principal Bulwark contributors discuss the news of the week

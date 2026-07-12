@@ -1,0 +1,75 @@
+{{ define "main" }}
+<div class="search-page">
+  <h1 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 20px;">{{ .Title }}</h1>
+  <div class="search-container">
+    <input type="search" id="search-input" class="search-input" placeholder="{{ .Params.placeholder | default "Search posts..." }}" autocomplete="off" autofocus>
+  </div>
+  <div id="search-results"></div>
+</div>
+
+<script>
+  (function() {
+    let posts = [];
+    const searchInput = document.getElementById('search-input');
+    const searchResults = document.getElementById('search-results');
+
+    // Fetch the index.json
+    fetch('/index.json')
+      .then(response => response.json())
+      .then(data => {
+        // Handle both arrays or wrapped data formats
+        posts = Array.isArray(data) ? data : (data.posts || []);
+      })
+      .catch(err => {
+        console.error('Failed to load search index:', err);
+        searchResults.innerHTML = '<p style="color: var(--accent-pink);">Error loading search index.</p>';
+      });
+
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.trim().toLowerCase();
+      if (!query) {
+        searchResults.innerHTML = '';
+        return;
+      }
+
+      const results = posts.filter(post => {
+        const title = (post.title || '').toLowerCase();
+        const content = (post.content || post.body || '').toLowerCase();
+        const tags = Array.isArray(post.tags) ? post.tags.join(' ').toLowerCase() : '';
+        return title.includes(query) || content.includes(query) || tags.includes(query);
+      });
+
+      if (results.length === 0) {
+        searchResults.innerHTML = '<p style="color: var(--text-secondary);">No results found.</p>';
+        return;
+      }
+
+      searchResults.innerHTML = results.map(post => {
+        // Create snippet
+        let snippet = post.content || post.body || '';
+        snippet = snippet.replace(/<[^>]*>/g, ''); // strip HTML
+        const queryIndex = snippet.toLowerCase().indexOf(query);
+        let start = Math.max(0, queryIndex - 60);
+        let end = Math.min(snippet.length, queryIndex + 100);
+        
+        let preview = snippet.substring(start, end).trim();
+        if (start > 0) preview = '...' + preview;
+        if (end < snippet.length) preview = preview + '...';
+        
+        // Highlight query
+        const reg = new RegExp(`(${query})`, 'gi');
+        preview = preview.replace(reg, '<mark style="background-color: rgba(57, 255, 208, 0.3); color: var(--accent-cyan); padding: 0 2px; border-radius: 2px;">$1</mark>');
+
+        return `
+          <div class="search-result-item" style="padding: 15px 0; border-bottom: 1px solid var(--border-color);">
+            <h3 class="search-result-title" style="font-size: 1.25rem; font-weight: 600; margin-bottom: 6px;">
+              <a href="${post.permalink || post.uri || post.url}">${post.title}</a>
+            </h3>
+            <p class="search-result-snippet" style="color: var(--text-secondary); font-size: 0.95rem;">${preview}</p>
+          </div>
+        `;
+      }).join('');
+    });
+  })();
+</script>
+{{ end }}

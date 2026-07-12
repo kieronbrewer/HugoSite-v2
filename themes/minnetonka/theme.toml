@@ -1,0 +1,6 @@
+name = "minnetonka"
+description = "An ultra-fast, minimal, neon-synthwave Hugo theme inspired by the colors of McKenzie Point, Minnetonka, MN."
+homepage = "https://github.com/kieronbrewer/HugoSite-v2"
+author = "Antigravity"
+license = "MIT"
+min_hugo_version = "0.100.0"

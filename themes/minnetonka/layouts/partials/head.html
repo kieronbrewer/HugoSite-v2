@@ -1,0 +1,28 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  
+  {{ with .Params.description | default .Site.Params.description }}
+  <meta name="description" content="{{ . }}">
+  {{ end }}
+  
+  {{ with .Params.keywords | default .Site.Params.keywords }}
+  <meta name="keywords" content="{{ delimit . ", " }}">
+  {{ end }}
+  
+  <meta name="author" content="{{ .Site.Params.author }}">
+  
+  <!-- CSS Asset Pipeline -->
+  {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  
+  {{ with .Site.Params.assets.favicon }}
+  <link rel="icon" href="{{ . }}">
+  {{ end }}
+  
+  <!-- RSS Link -->
+  {{ with .OutputFormats.Get "RSS" }}
+  <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ $.Site.Title }}">
+  {{ end }}
+</head>
